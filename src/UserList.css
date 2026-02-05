@@ -1,0 +1,105 @@
+.user-list-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #1a0f0b 0%, #2d1b12 50%, #3a2a1f 100%);
+  min-height: 100vh;
+}
+
+.user-list-container h1 {
+  text-align: center;
+  color: #d4a574;
+  margin-bottom: 2rem;
+  font-size: 2.5rem;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.users-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.user-card {
+  background: linear-gradient(135deg, #2c1f15 0%, #3a2a1f 50%, #4a3628 100%);
+  border: 1px solid #5a3f2a;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 
+    0 8px 32px rgba(0, 0, 0, 0.6),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.user-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #d4a574, transparent);
+}
+
+.user-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 
+    0 20px 40px rgba(0, 0, 0, 0.8),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  border-color: #d4a574;
+}
+
+.user-avatar {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #5a3f2a, #7a5a3f);
+  border: 2px solid #8a6a4a;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #f0d4a5;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+.user-info h3 {
+  color: #f0d4a5;
+  margin: 0 0 0.5rem 0;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.username {
+  color: #d4a574;
+  margin: 0 0 0.5rem 0;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.email, .location, .company {
+  color: #b89a7a;
+  margin: 0 0 0.3rem 0;
+  font-size: 0.9rem;
+}
+
+.loading, .error {
+  text-align: center;
+  font-size: 1.2rem;
+  padding: 2rem;
+  color: #d4a574;
+  background: rgba(42, 29, 21, 0.8);
+  border-radius: 12px;
+  margin: 2rem;
+  border: 1px solid #5a3f2a;
+}
+
+.error {
+  color: #e68a6e;
+  border-color: #8a4a3a;
+}
